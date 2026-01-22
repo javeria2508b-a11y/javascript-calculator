@@ -1,0 +1,64 @@
+@font-face {
+  font-family: 'Butterpop';
+  src: url('../butterpop/Butterpop.ttf') ;
+}
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+.background{
+    height: 100vh;
+    width: 100vw;
+    background-color: pink ;
+    display: flex;
+    flex-direction: column;   /* 👈 THIS FIXES IT */
+    justify-content: center;
+    align-items: center; }
+
+    .page-title{
+    margin-bottom: 20px;
+    font-size: 50px;
+    font-weight: bold;
+    color: #e9016d;
+    font-family: "Butterpop";
+}
+
+.calculator{
+    background-color: white;
+    height: 450px;
+    width: 320px;
+    border-radius: 20px;
+    padding: 15px 10px ;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-evenly; */
+    flex-wrap: wrap;
+    background-color: rgb(255, 156, 172);
+    gap: 20px;
+    
+}
+#calc-inp{
+    width: 100%;
+    height: 80px;
+    border-radius: 15px;
+    border: 1px solid white;
+    padding: 0px 20px;
+
+}
+.btngroup button{
+  padding: 15px 20px;
+  background-color: rgb(236, 207, 212);
+  border: 1px solid white;
+
+}
+.btncontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 30px;
+}
+
