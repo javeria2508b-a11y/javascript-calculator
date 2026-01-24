@@ -13,7 +13,7 @@
     width: 100vw;
     background-color: pink ;
     display: flex;
-    flex-direction: column;   /* 👈 THIS FIXES IT */
+    flex-direction: column;   
     justify-content: center;
     align-items: center; }
 
